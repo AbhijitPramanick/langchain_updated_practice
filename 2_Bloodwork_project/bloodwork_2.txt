@@ -1,0 +1,69 @@
+Patient Name: Rajesh Kumar
+Age/Gender: 48 Years / Male
+Date: 23-Jun-2026
+
+COMPLETE BLOOD COUNT (CBC)
+Test	Result	Reference Range
+Hemoglobin	11.8 g/dL ↓	13.5 - 17.5
+RBC Count	4.1 million/µL ↓	4.5 - 5.9
+WBC Count	12,800 /µL ↑	4,000 - 11,000
+Platelet Count	480,000 /µL ↑	150,000 - 450,000
+ESR	38 mm/hr ↑	<20
+
+Interpretation: Mild anemia and evidence of inflammation/infection.
+
+BLOOD SUGAR PROFILE
+Test	Result	Reference Range
+Fasting Blood Sugar	126 mg/dL ↑	70 - 99
+Post-Prandial Blood Sugar	198 mg/dL ↑	<140
+HbA1c	6.8% ↑	<5.7
+
+Interpretation: Diabetes mellitus.
+
+LIPID PROFILE
+Test	Result	Reference Range
+Total Cholesterol	268 mg/dL ↑	<200
+Triglycerides	310 mg/dL ↑	<150
+HDL Cholesterol	34 mg/dL ↓	>40
+LDL Cholesterol	172 mg/dL ↑	<130
+Cholesterol/HDL Ratio	7.9 ↑	<5
+
+Interpretation: High cardiovascular risk.
+
+LIVER FUNCTION TEST (LFT)
+Test	Result	Reference Range
+Total Bilirubin	1.3 mg/dL ↑	0.2 - 1.2
+SGOT (AST)	72 U/L ↑	5 - 40
+SGPT (ALT)	98 U/L ↑	5 - 41
+Alkaline Phosphatase	155 U/L ↑	44 - 147
+
+Interpretation: Liver inflammation, possibly fatty liver disease.
+
+KIDNEY FUNCTION TEST (KFT)
+Test	Result	Reference Range
+Serum Creatinine	1.7 mg/dL ↑	0.7 - 1.3
+Blood Urea	52 mg/dL ↑	15 - 40
+Uric Acid	8.4 mg/dL ↑	3.5 - 7.2
+eGFR	48 mL/min/1.73m² ↓	>90
+
+Interpretation: Moderate kidney dysfunction.
+
+THYROID PROFILE
+Test	Result	Reference Range
+TSH	8.6 µIU/mL ↑	0.4 - 4.0
+Free T4	0.7 ng/dL ↓	0.8 - 1.8
+
+Interpretation: Hypothyroidism.
+
+VITAMIN PROFILE
+Test	Result	Reference Range
+Vitamin D (25-OH)	12 ng/mL ↓	30 - 100
+Vitamin B12	190 pg/mL ↓	200 - 900
+
+Interpretation: Deficiency of Vitamin D and Vitamin B12.
+
+INFLAMMATORY MARKERS
+Test	Result	Reference Range
+CRP	12.5 mg/L ↑	<3.0
+
+Interpretation: Significant inflammation present.

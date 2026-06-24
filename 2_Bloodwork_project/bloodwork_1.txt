@@ -1,0 +1,72 @@
+COMPLETE BLOOD WORK REPORT
+
+Patient Name: Rajesh Kumar
+Age/Gender: 48 Years / Male
+Patient ID: RK480623
+Date of Collection: 23-Jun-2026
+Referring Physician: Dr. Sharma
+
+COMPLETE BLOOD COUNT (CBC)
+
+Hemoglobin (Hb): 14.2 g/dL (13.5 - 17.5)
+RBC Count: 4.85 million/µL (4.5 - 5.9)
+Hematocrit (HCT): 42.8% (41 - 53)
+MCV: 88.2 fL (80 - 100)
+MCH: 29.3 pg (27 - 33)
+MCHC: 33.2 g/dL (32 - 36)
+RDW: 13.1% (11.5 - 14.5)
+WBC Count: 7,200 /µL (4,000 - 11,000)
+Platelet Count: 265,000 /µL (150,000 - 450,000)
+
+Differential Leukocyte Count
+Neutrophils: 58%
+Lymphocytes: 32%
+Monocytes: 6%
+Eosinophils: 3%
+Basophils: 1%
+
+BLOOD SUGAR PROFILE
+Fasting Blood Sugar: 96 mg/dL
+Post-Prandial Blood Sugar: 128 mg/dL
+HbA1c: 5.6%
+
+LIPID PROFILE
+Total Cholesterol: 188 mg/dL
+Triglycerides: 142 mg/dL
+HDL Cholesterol: 48 mg/dL
+LDL Cholesterol: 112 mg/dL
+VLDL: 28 mg/dL
+Cholesterol/HDL Ratio: 3.9
+
+LIVER FUNCTION TEST (LFT)
+Total Bilirubin: 0.8 mg/dL
+Direct Bilirubin: 0.2 mg/dL
+SGOT (AST): 26 U/L
+SGPT (ALT): 29 U/L
+Alkaline Phosphatase: 82 U/L
+Total Protein: 7.1 g/dL
+Albumin: 4.3 g/dL
+
+KIDNEY FUNCTION TEST (KFT)
+Serum Creatinine: 0.98 mg/dL
+Blood Urea: 28 mg/dL
+Uric Acid: 5.4 mg/dL
+eGFR: 92 mL/min/1.73m²
+
+ELECTROLYTES
+Sodium: 139 mmol/L
+Potassium: 4.3 mmol/L
+Chloride: 102 mmol/L
+
+THYROID PROFILE
+TSH: 2.4 µIU/mL
+Free T4: 1.2 ng/dL
+Free T3: 3.1 pg/mL
+
+VITAMIN PROFILE
+Vitamin D (25-OH): 34 ng/mL
+Vitamin B12: 425 pg/mL
+
+INFLAMMATION MARKERS
+ESR: 12 mm/hr
+CRP: 1.8 mg/L
