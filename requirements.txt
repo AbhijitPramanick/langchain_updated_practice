@@ -8,3 +8,8 @@ ipykernel
 notebook
 google-genai
 chromadb
+langchain-community
+pypdf
+langchain-huggingface
+langchain-chroma
+sentence-transformers
